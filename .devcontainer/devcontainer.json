@@ -1,0 +1,14 @@
+{
+  "name": "AlphaAlgebra Auditing Environment",
+  "image": "://microsoft.com",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "rust-lang.rust-analyzer",
+        "tamasfe.even-better-toml",
+        "serayuzgur.crates"
+      ]
+    }
+  },
+  "postCreateCommand": "rustup component add clippy rustfmt"
+}

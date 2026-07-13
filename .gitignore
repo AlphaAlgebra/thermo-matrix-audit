@@ -1,0 +1,15 @@
+\# Rust Build Artifacts
+/target/
+**/*.rs.bk
+
+# Python Virtual Environments & Cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated Output Media & Downloads
+california_compliance_matrix.png
+california_title24_compliance_guide.pdf
+
